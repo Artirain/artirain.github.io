@@ -1,6 +1,6 @@
 # artirain.github.io
 
-Портфолио Артура, AI-инженера: https://artirain.github.io
+Портфолио Артура, фуллстек AI-инженера: https://artirain.github.io
 
 ![Превью: Эсдес в шапке, ниже замёрзшая река и стоянка проекта](docs/preview.png)
 
