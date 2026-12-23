@@ -1,20 +1,20 @@
 # artirain.github.io
 
-Портфолио Артура, фуллстек AI-инженера: https://artirain.github.io
+Portfolio of Artur, Fullstack AI Engineer: https://artirain.github.io
 
-![Превью: Эсдес в шапке, ниже замёрзшая река и стоянка проекта](docs/preview.png)
+![Preview: Esdeath in the header, a frozen river and a project stop below](docs/preview.png)
 
-Статика без сборки: `index.html`, `styles.css`, `main.js`. Деплой: GitHub Pages из ветки `main`.
+Static files, no build step: `index.html`, `styles.css`, `main.js`. Deployed with GitHub Pages from `main`.
 
 ```
 python -m http.server 8899
 ```
 
-## Как устроено
+## How it works
 
-- По странице вьётся замёрзшая река. `main.js` прокладывает её через сцены проектов, фонарь плывёт по ней за прокруткой, в конце загорается окно хижины.
-- Гонка саней идёт с задержками, измеренными в [finetune-vs-prompt](https://github.com/Artirain/finetune-vs-prompt). Меняются в `data-ms`.
-- Сцены нарисованы в SVG прямо в разметке, кот собран из строк `CAT` в `main.js`.
-- При `prefers-reduced-motion` анимация и снег выключены.
+- A frozen river winds down the page. `main.js` lays it through the project scenes, a lantern follows the scroll, and the cabin window lights up at the end.
+- The sled race uses the latencies measured in [finetune-vs-prompt](https://github.com/Artirain/finetune-vs-prompt). Change them in `data-ms`.
+- The scenes are inline SVG, the cat is built from the `CAT` strings in `main.js`.
+- Animation and snow are off with `prefers-reduced-motion`.
 
-В шапке Эсдес из «Akame ga Kill!» (Такахиро, Тэцуя Тасиро).
+The header shows Esdeath from Akame ga Kill! (Takahiro, Tetsuya Tashiro).
