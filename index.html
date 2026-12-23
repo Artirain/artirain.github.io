@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Артур, Fullstack AI Engineer</title>
-<meta name="description" content="Фуллстек AI-инженер: интерфейсы, серверы, шлюзы к моделям, агенты, MCP-серверы, боты поддержки, генерация картинок, видео и голоса.">
+<title>Artur, Fullstack AI Engineer</title>
+<meta name="description" content="Fullstack AI engineer: web interfaces, backends, model gateways, agents, MCP servers, support bots, image, video and voice generation.">
 <meta name="theme-color" content="#0c1a45">
-<meta property="og:title" content="Артур, Fullstack AI Engineer">
-<meta property="og:description" content="Шлюзы к моделям, агенты, MCP-серверы, боты поддержки, генерация медиа.">
+<meta property="og:title" content="Artur, Fullstack AI Engineer">
+<meta property="og:description" content="Web interfaces, backends, model gateways, agents, MCP servers, support bots, media generation.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://artirain.github.io/">
 <meta property="og:image" content="https://artirain.github.io/assets/hero.jpg">
@@ -19,16 +19,16 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<a class="skip" href="#trail">К проектам</a>
+<a class="skip" href="#trail">Skip to projects</a>
 <canvas id="snow" aria-hidden="true"></canvas>
 
 <header class="hero">
-  <div class="hero__art"><img src="assets/hero.jpg" width="1600" height="800" fetchpriority="high" alt="Эсдес из Akame ga Kill! в белой фуражке, вокруг падает снег"></div>
+  <div class="hero__art"><img src="assets/hero.jpg" width="1600" height="800" fetchpriority="high" alt="Esdeath from Akame ga Kill! in a white officer cap, snow falling around her"></div>
   <div class="hero__text">
-    <h1>Артур</h1>
+    <h1>Artur</h1>
     <p class="hero__role">Fullstack AI Engineer</p>
-    <p class="hero__lede">Делаю продукты с ИИ целиком: интерфейс, сервер, шлюзы, которые распределяют запросы между моделями, агентов, MCP-серверы, ботов поддержки, генерацию картинок, видео и голоса.</p>
-    <p class="links"><a class="btn btn--warm" href="https://t.me/artiraiin">Написать в Telegram</a><a class="btn" href="https://github.com/Artirain">GitHub</a></p>
+    <p class="hero__lede">I build AI products end to end: the web interface, the backend, gateways that route requests across models, agents, MCP servers, support bots, image, video and voice generation.</p>
+    <p class="links"><a class="btn btn--warm" href="https://t.me/artiraiin">Message me on Telegram</a><a class="btn" href="https://github.com/Artirain">GitHub</a></p>
   </div>
 </header>
 
@@ -40,26 +40,26 @@
   <article class="stop" id="finetune">
     <div class="stop__text">
       <h2>finetune-vs-prompt</h2>
-      <p>Проверил, когда маленькую модель выгоднее дообучить, чем писать промпты большой. Задача: понять настроение финансовой новости.</p>
-      <p class="dim">Сани едут столько, сколько модель отвечала на самом деле. Дообучение заняло 15 минут на одной RTX 3060.</p>
-      <p class="links"><button class="btn btn--warm" id="race-go">Старт</button><a class="btn" href="https://github.com/Artirain/finetune-vs-prompt">Код</a></p>
-      <p class="fine">Точность: 0.5B на 1908 примерах, 7B на 200, gpt-5.5 на 40.</p>
+      <p>I measured when tuning a small model beats prompting a big one. The task: read the sentiment of financial news.</p>
+      <p class="dim">Each sled takes as long as its model really took to answer. Tuning took 15 minutes on a single RTX 3060.</p>
+      <p class="links"><button class="btn btn--warm" id="race-go">Start the race</button><a class="btn" href="https://github.com/Artirain/finetune-vs-prompt">Code</a></p>
+      <p class="fine">Accuracy measured on 1908 examples for 0.5B, 200 for 7B and 40 for gpt-5.5.</p>
     </div>
     <div class="stop__scene race" id="race">
-      <div class="lane" data-ms="86"><span class="lane__name">Qwen 0.5B + LoRA</span><span class="lane__acc">89.7% верно</span><i class="sled"></i><output>86 мс</output></div>
-      <div class="lane" data-ms="2577"><span class="lane__name">Qwen 7B</span><span class="lane__acc">78.0% верно</span><i class="sled"></i><output>2.6 с</output></div>
-      <div class="lane" data-ms="7701"><span class="lane__name">gpt-5.5</span><span class="lane__acc">75.0% верно</span><i class="sled"></i><output>7.7 с</output></div>
+      <div class="lane" data-ms="86"><span class="lane__name">Qwen 0.5B + LoRA</span><span class="lane__acc">89.7% correct</span><i class="sled"></i><output>86 ms</output></div>
+      <div class="lane" data-ms="2577"><span class="lane__name">Qwen 7B</span><span class="lane__acc">78.0% correct</span><i class="sled"></i><output>2.6 s</output></div>
+      <div class="lane" data-ms="7701"><span class="lane__name">gpt-5.5</span><span class="lane__acc">75.0% correct</span><i class="sled"></i><output>7.7 s</output></div>
     </div>
   </article>
 
   <article class="stop stop--flip" id="hunter">
     <div class="stop__text">
       <h2>job-hunter</h2>
-      <p>Агент ищет вакансии на hh.ru, отбирает подходящие, пишет письмо под каждую и откликается сам.</p>
-      <p class="read" aria-live="polite"><b id="mail-step">Письмо ждёт</b></p>
-      <p class="links"><button class="btn btn--warm" id="mail-go">Пустить вакансию</button><a class="btn" href="https://github.com/Artirain/job-hunter">Код</a></p>
+      <p>An agent that finds vacancies on hh.ru, keeps the ones that fit, writes a cover letter for each and applies on its own.</p>
+      <p class="read" aria-live="polite"><b id="mail-step">The letter is waiting</b></p>
+      <p class="links"><button class="btn btn--warm" id="mail-go">Send a vacancy</button><a class="btn" href="https://github.com/Artirain/job-hunter">Code</a></p>
     </div>
-    <div class="stop__scene"><svg viewBox="0 0 520 380" role="img" aria-label="Пять столбов с флажками, между ними едет конверт">
+    <div class="stop__scene"><svg viewBox="0 0 520 380" role="img" aria-label="Five posts with flags, an envelope travels between them">
       <path class="snowbank" d="M14 300C60 226 170 250 262 238s196-14 240 58c10 60-110 70-246 70S0 366 14 300z"/>
       <path d="M52 118Q104 150 156 118T260 118T364 118T468 118" fill="none" stroke="#7fb0ff" stroke-width="3"/>
       <g id="posts"></g>
@@ -69,14 +69,14 @@
   <article class="stop" id="mcp">
     <div class="stop__text">
       <h2>nodemaven-mcp</h2>
-      <p>MCP-сервер, с которым ИИ-агент открывает страницу так, как её видит человек в другой стране. Подключается к Claude Code, Claude Desktop, Cursor.</p>
-      <div class="pick" role="group" aria-label="Откуда смотреть" id="geo-pick">
-        <button aria-pressed="true" data-geo="de,munich" data-turn="-34">Мюнхен</button><button aria-pressed="false" data-geo="br,sao_paulo" data-turn="-78">Сан-Паулу</button><button aria-pressed="false" data-geo="jp,tokyo" data-turn="32">Токио</button>
+      <p>An MCP server that lets an AI agent open a page the way a visitor from another country sees it. Works in Claude Code, Claude Desktop and Cursor.</p>
+      <div class="pick" role="group" aria-label="Where to look from" id="geo-pick">
+        <button aria-pressed="true" data-geo="de,munich" data-turn="-34">Munich</button><button aria-pressed="false" data-geo="br,sao_paulo" data-turn="-78">São Paulo</button><button aria-pressed="false" data-geo="jp,tokyo" data-turn="32">Tokyo</button>
       </div>
       <pre class="call" aria-live="polite"><code id="geo-call">nodemaven_fetch(url, country="de", city="munich")</code></pre>
-      <p class="links"><a class="btn" href="https://github.com/Artirain/nodemaven-mcp">Код</a></p>
+      <p class="links"><a class="btn" href="https://github.com/Artirain/nodemaven-mcp">Code</a></p>
     </div>
-    <div class="stop__scene"><svg viewBox="0 0 520 440" role="img" aria-label="Маяк на льдине светит в выбранную сторону">
+    <div class="stop__scene"><svg viewBox="0 0 520 440" role="img" aria-label="A lighthouse on an ice floe shines in the chosen direction">
       <defs><linearGradient id="beam" x1="0" y1="1" x2="0" y2="0"><stop stop-color="#ffcf7a" stop-opacity=".85"/><stop offset="1" stop-color="#ffcf7a" stop-opacity="0"/></linearGradient></defs>
       <g id="beam-turn"><path d="M260 132L206-150h108z" fill="url(#beam)"/></g>
       <path class="snowbank" d="M40 372c30-60 130-58 220-60s200 6 222 62c6 40-100 48-224 48S24 414 40 372z"/>
@@ -87,30 +87,30 @@
 
   <article class="stop stop--flip" id="fun">
     <div class="stop__text">
-      <h2>Привал</h2>
-      <p><a href="https://github.com/Artirain/pixel-pet">pixel-pet</a>: пиксельный кот живёт поверх окон, засыпает от скуки и напоминает размяться. Этого тоже можно погладить.</p>
-      <p><a href="https://github.com/Artirain/yandex-music-rpc">yandex-music-rpc</a>: показывает в Discord, что играет в Яндекс Музыке.</p>
-      <p class="dim">Ещё по пути: <a href="https://github.com/Artirain/qcai-skills">qcai-skills</a>, <a href="https://github.com/Artirain/blogger-scout">blogger-scout</a>, <a href="https://github.com/Artirain/django-stripe-checkout">django-stripe-checkout</a>.</p>
+      <h2>Campfire</h2>
+      <p><a href="https://github.com/Artirain/pixel-pet">pixel-pet</a>: a pixel cat that lives on top of your windows, falls asleep when bored and reminds you to stretch. You can pet this one too.</p>
+      <p><a href="https://github.com/Artirain/yandex-music-rpc">yandex-music-rpc</a>: shows in Discord what is playing in Yandex Music.</p>
+      <p class="dim">Also along the way: <a href="https://github.com/Artirain/qcai-skills">qcai-skills</a>, <a href="https://github.com/Artirain/blogger-scout">blogger-scout</a>, <a href="https://github.com/Artirain/django-stripe-checkout">django-stripe-checkout</a>.</p>
     </div>
-    <div class="stop__scene"><button class="pet" id="pet" aria-label="Погладить кота"><svg viewBox="0 0 520 380" aria-hidden="true">
+    <div class="stop__scene"><button class="pet" id="pet" aria-label="Pet the cat"><svg viewBox="0 0 520 380" aria-hidden="true">
       <path class="snowbank" d="M20 306c20-64 130-66 240-68s220 6 240 66c8 50-110 62-240 62S6 360 20 306z"/>
       <defs><radialGradient id="camp"><stop stop-color="#ffb84d" stop-opacity=".6"/><stop offset="1" stop-color="#ffb84d" stop-opacity="0"/></radialGradient></defs><circle cx="396" cy="246" r="150" fill="url(#camp)"/><path d="M346 292l100-22M346 270l100 22" stroke="#7a4a26" stroke-width="13" stroke-linecap="round"/><path class="fire" d="M396 176c30 34 34 66 18 92h-38c-16-22-8-40 6-54 2 12 6 16 10 18 8-20 0-38 4-56z" fill="#ff9d2e"/><path class="fire" d="M396 226c14 16 14 30 6 42h-16c-6-12 0-26 10-42z" fill="#fff0c4"/>
       <g id="cat" shape-rendering="crispEdges"></g></svg></button></div>
   </article>
 
-  <section class="tools"><h2>Чем работаю</h2>
-    <p>Чем выше кристалл, тем чаще беру инструмент сейчас.</p>
-    <div class="tools__scroll" tabindex="0" role="region" aria-label="Стек"><img src="assets/stack.svg" width="1280" height="400" loading="lazy" alt="Каждый день: Python, Node.js, Claude, OpenAI. Часто: Go, Playwright, Next.js, MCP. Иногда: Docker, Linux"></div>
+  <section class="tools"><h2>What I work with</h2>
+    <p>The taller the crystal, the more often I use it now.</p>
+    <div class="tools__scroll" tabindex="0" role="region" aria-label="Stack"><img src="assets/stack.svg" width="1280" height="400" loading="lazy" alt="Every day: Python, Node.js, Claude, OpenAI. Often: Go, Playwright, Next.js, MCP. Sometimes: Docker, Linux"></div>
   </section>
 
   <section class="stop stop--end" id="contacts">
     <div class="stop__text">
-      <h2>Дошли</h2>
-      <p>Расскажите, что хотите собрать.</p>
+      <h2>You made it</h2>
+      <p>Tell me what you want to build.</p>
       <p class="links"><a class="btn btn--warm" href="https://t.me/artiraiin">@artiraiin</a><a class="btn" href="mailto:ansre1313@gmail.com">ansre1313@gmail.com</a></p>
-      <p class="dim">Раньше: AI Engineer на фрилансе, магазин с доставкой по Таиланду, 2024–2026. Младший разработчик в «Темир Тулпар Азия», 2022–2023.</p>
+      <p class="dim">Before: freelance AI Engineer for a shop that delivers across Thailand, 2024–2026. Junior Developer at Temir Tulpar Asia, 2022–2023.</p>
     </div>
-    <div class="stop__scene"><svg viewBox="0 0 520 400" id="hut" role="img" aria-label="Хижина в снегу, окно загорается, когда фонарь доходит до неё">
+    <div class="stop__scene"><svg viewBox="0 0 520 400" id="hut" role="img" aria-label="A cabin in the snow, its window lights up when the lantern reaches it">
       <path class="snowbank" d="M10 330c30-66 140-58 250-60s230 0 250 58c10 44-116 54-250 54S-4 376 10 330z"/>
       <path d="M150 300V190h210v110z" fill="#5b3a2a"/><path d="M150 212h210M150 236h210M150 260h210M150 284h210" stroke="#432a1f" stroke-width="3"/>
       <path d="M122 200L255 96l133 104-22 8L255 122 144 208z" fill="#eaf4ff"/><path d="M160 196l95-74 95 74z" fill="#4a2f23"/><path d="M314 136V92h26v64z" fill="#6b4a3a"/>
@@ -119,7 +119,7 @@
   </section>
 </main>
 
-<footer><p>В шапке Эсдес из «Akame ga Kill!», авторы Такахиро и Тэцуя Тасиро. Она же встречает в <a href="https://github.com/Artirain">моём профиле на GitHub</a>.</p></footer>
+<footer><p>The header shows Esdeath from Akame ga Kill! by Takahiro and Tetsuya Tashiro. She also greets you on <a href="https://github.com/Artirain">my GitHub profile</a>.</p></footer>
 <script src="main.js"></script>
 </body>
 </html>

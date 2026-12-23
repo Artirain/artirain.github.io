@@ -70,11 +70,11 @@ $('#race-go').addEventListener('click', async ({ currentTarget: button }) => {
   }));
   race.classList.remove('run');
   button.disabled = false;
-  button.textContent = 'Ещё раз';
+  button.textContent = 'Race again';
 });
 
 /* job-hunter: one letter goes through the stages */
-const STEPS = ['Нашёл вакансию на hh.ru', 'Отсеял неподходящие', 'Проверил, что компания правда использует ИИ', 'Написал письмо под вакансию', 'Откликнулся и прислал карточку в Telegram'];
+const STEPS = ['Found a vacancy on hh.ru', 'Dropped the ones that do not fit', 'Checked that the company really uses AI', 'Wrote a cover letter for it', 'Applied and sent a card to Telegram'];
 $('#posts').innerHTML = STEPS.map((_, i) => {
   const x = 52 + i * 104;
   return `<path d="M${x - 5} 118h10v190h-10z" fill="#6b4a3a"/><path class="flag" d="M${x + 5} 122h44l-12 15 12 15h-44z"/>`;
@@ -93,7 +93,7 @@ $('#mail-go').addEventListener('click', async ({ currentTarget: button }) => {
     await wait(1300);
   }
   button.disabled = false;
-  button.textContent = 'Пустить ещё одну';
+  button.textContent = 'Send another one';
 });
 
 /* lighthouse */
