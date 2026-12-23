@@ -111,7 +111,7 @@ const CAT = [
   '..k.......k.......', '.kvk.....kvk......', '.kpvk...kvpk......', '.kvvvkkkvvvk......', 'kvvvvvvvvvvvk.....',
   'kvvvvvvvvvvvk..kk.', 'kvvvvvvvvvvvk.kvvk', 'kvwwvvpvvwwvk.kvvk', '.kvwwwwwwwvk..kvk.', '..kkvvvvvkk..kvvk.',
   '..kvvwwwvvk.kvvk..', '.kvvwwwwwvvkvvk...', '.kvvwwwwwvvvvk....', '.kvwwkwkwwvvk.....', '..kkk.k.kkkk......'];
-const INK = { k: '#1b1450', v: '#8d6cf0', w: '#efe6ff', p: '#ff9fb6' };
+const INK = { k: '#0f2257', v: '#5b8cf5', w: '#eaf4ff', p: '#ff9fb6' };
 const px = (x, y, fill, w = 1, h = 1) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${fill}"/>`;
 $('#cat').innerHTML = `<g transform="translate(86 118) scale(12.5)">${CAT.map((row, y) => [...row].map((c, x) => (INK[c] ? px(x, y, INK[c]) : '')).join('')).join('')}
   <g class="eyes-open">${px(3, 5, '#ffd48a', 2, 2) + px(4, 5, INK.k, 1, 2) + px(8, 5, '#ffd48a', 2, 2) + px(8, 5, INK.k, 1, 2)}</g>
